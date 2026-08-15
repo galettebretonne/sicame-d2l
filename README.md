@@ -118,12 +118,6 @@ Cette intégration utilise l'API [Sicame D2L](https://d2lapi.sicame.io/swagger/i
 - Récupération de l'état (ISOUSC)
 - Détection automatique du type de contrat
 
-## Avant de publier
-
-N'oubliez pas de mettre à jour dans `manifest.json` :
-- `codeowners` : votre pseudo GitHub
-- `documentation` et `issue_tracker` : l'URL de votre dépôt
-
 ## Licence
 
 MIT
