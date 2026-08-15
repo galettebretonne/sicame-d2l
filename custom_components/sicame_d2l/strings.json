@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sicame D2L Connection",
+        "description": "Enter your Consospy / Sicame credentials",
+        "data": {
+          "login": "Login",
+          "password": "Password"
+        }
+      },
+      "select_module": {
+        "title": "Select D2L Module",
+        "description": "Select the D2L module to configure",
+        "data": {
+          "module_id": "D2L Module"
+        }
+      },
+      "reauth": {
+        "title": "Sicame D2L Re-authentication",
+        "description": "Your credentials are needed to renew access",
+        "data": {
+          "login": "Login",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid login or password",
+      "cannot_connect": "Unable to connect to Sicame server",
+      "no_modules": "No D2L module found for this account",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This D2L module is already configured",
+      "reauth_successful": "Re-authentication successful"
+    }
+  }
+}
