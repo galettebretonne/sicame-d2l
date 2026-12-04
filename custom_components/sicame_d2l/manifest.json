@@ -3,10 +3,10 @@
   "name": "Sicame D2L",
   "codeowners": ["@galettebretonne"],
   "config_flow": true,
+  "dependencies": [],
   "documentation": "https://github.com/galettebretonne/sicame-d2l",
-  "issue_tracker": "https://github.com/galettebretonne/sicame-d2l/issues",
   "iot_class": "cloud_polling",
-  "version": "1.0.0",
+  "issue_tracker": "https://github.com/galettebretonne/sicame-d2l/issues",
   "requirements": [],
-  "dependencies": []
+  "version": "1.0.0"
 }
