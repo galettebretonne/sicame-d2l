@@ -2,6 +2,5 @@
   "name": "Sicame D2L",
   "render_readme": true,
   "country": ["FR"],
-  "homeassistant": "2024.2.0",
-  "domains": ["sensor"]
+  "homeassistant": "2024.2.0"
 }
